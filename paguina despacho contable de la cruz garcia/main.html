@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De la cruz Garcia contadores</title>
+
+    <style>
+        /* Configuración general de la página */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #FFFFFF;
+            font-family: Arial, sans-serif;
+            color: #1B241F;
+            position: relative;
+            overflow-x: hidden;
+
+            /* Empuja el contacto hasta abajo */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Curva inferior izquierda (#6D957A) */
+        body::before {
+            content: "";
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 26vw;
+            height: 58vh;
+            background-color: #6D957A;
+            border-top-right-radius: 100% 95%;
+            z-index: -1;
+        }
+
+        /* Curva superior derecha (#0C4D27) */
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 26vw;
+            height: 58vh;
+            background-color: #6D957A;
+            border-bottom-left-radius: 100% 95%;
+            z-index: -1;
+        }
+
+        /* Encabezado centrado */
+        .encabezado {
+            text-align: center;
+            padding: 35px 20px 20px;
+        }
+
+        .titulo {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #000000;
+            margin: 0;
+        }
+
+        .eslogan {
+            font-size: 1.2rem;
+            color: #000000;
+            font-style: italic;
+            margin: 8px 0 0;
+        }
+
+        /* Contenedor principal: servicios a la izquierda, logos a la derecha */
+        .contenido {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+            max-width: 1100px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px 40px;
+        }
+
+        /* Lista de servicios sin barra verde ni fondo */
+        .servicios {
+            flex: 1;
+            padding: 20px 25px;
+        }
+
+        .servicios p {
+            margin: 10px 0;
+            font-size: 1.05rem;
+        }
+
+        /* Columna de imágenes en el lateral derecho */
+        .logos-derecha {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .logos-derecha img {
+            width: 180px;
+            height: auto;
+            display: block;
+        }
+
+        /* Contacto hasta la parte de abajo */
+        .contacto {
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            font-weight: bold;
+            color: #0C4D27;
+            background-color: rgba(244, 247, 245, 0.9);
+            border-top: 2px solid #6D957A;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="encabezado">
+        <p class="titulo">DE LA CRUZ GARCIA CONTADORES</p>
+        <p class="eslogan">Caminamos juntos, crecemos juntos</p>
+    </header>
+
+    <main class="contenido">
+        <section class="servicios">
+            <p>Contabilidad Financiera de personas físicas y morales</p>
+            <p>Régimen simplificado de confianza</p>
+            <p>Régimen General de ley</p>
+            <p>Arrendamiento</p>
+            <p>Actividades empresariales</p>
+            <p>Cálculo de impuestos</p>
+            <p>Cálculo de nóminas</p>
+            <p>Asesoría en materia laboral</p>
+            <p>Determinación de Cuotas IMSS</p>
+            <p>Repse</p>
+            <p>Siroc</p>
+        </section>
+
+        <aside class="logos-derecha">
+            <img src="images.png" alt="Logo IMSS">
+            <img src="SAT-Logo.jpeg" alt="Logo SAT">
+        </aside>
+    </main>
+
+    <footer class="contacto">
+        <p>Contacto: joseantoniodelacruztapia73@gmail.com</p>
+    </footer>
+
+</body>
+</html>
